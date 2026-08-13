@@ -24,15 +24,17 @@ type Lang = 'en' | 'zh'
 
 const COPY = {
   en: {
-    title: 'About Sen',
+    title: 'Xia Kun',
     paragraphs: [
-      "I'm Sen — a creative technologist living where code meets art. I spend my days around coding, creativity, playful interaction & design, and CG work. I love studying and combining skills across different fields — to create, and to explore more possibilities.",
+      'WebGIS Developer with hands-on experience in Cesium, Leaflet, Mapbox GL and OpenLayers. Skilled in GIS data production and publishing, with a strong record of building and maintaining localized GIS platforms.',
+      'Eager to learn, detail-oriented and dependable. Call: 173****7856 · Email: 192****6348@qq.com',
     ],
   },
   zh: {
-    title: 'About Sen',
+    title: '夏琨',
     paragraphs: [
-      '我是 Sen——一个游走在代码与艺术之间的创意技术人。我常年和 Coding、创意、有趣的交互 & 设计、CG 创作等打交道，喜欢研究并组合不同领域的技能，来创造并探索更多可能性。',
+      'WebGIS 开发工程师，熟悉 Cesium、Leaflet、Mapbox GL、OpenLayers 等地图引擎，具备地理数据制作发布与国产化 GIS 平台开发经验。',
+      '工作认真、责任心强、能吃苦，主动学习新知识。求职意向：WebGIS 开发工程师。电话：173****7856 · 邮箱：192****6348@qq.com',
     ],
   },
 }
@@ -170,12 +172,12 @@ export default function App() {
         <span className="hero-mark bl">+</span>
         <span className="hero-mark br">+</span>
         <div className="hero-meta hm-tl">
-          <span className="hm-name">Sen Zheng 郑越升</span>
-          <span>Creative Technologist</span>
+          <span className="hm-name">夏琨 Xia Kun</span>
+          <span>WebGIS Developer</span>
         </div>
-        <div className="hero-meta hm-tr">Portfolio — 2026</div>
-        <div className="hero-meta hm-bl">Code · Art · Play</div>
-        <div className="hero-meta hm-right">Based in Shenzhen</div>
+        <div className="hero-meta hm-tr">Résumé — 2026</div>
+        <div className="hero-meta hm-bl">GIS · Code · Data</div>
+        <div className="hero-meta hm-right">Based in Wuhan</div>
       </motion.div>
 
       {/* 全屏胶片噪点蒙层（multiply 混合） */}

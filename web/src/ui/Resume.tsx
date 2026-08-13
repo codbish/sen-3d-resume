@@ -5,19 +5,14 @@ import { FOCUS_POINTS } from '../data/focusPoints'
 
 const SOCIAL_LINKS = [
   {
-    id: 'douyin',
-    label: '抖音',
-    href: 'https://www.douyin.com/user/MS4wLjABAAAAlmQDgHf0NlbsjrfWENm8LyrIikxSRRq7mzlzQSIStQJkV7Ju52B6A55zw5TUDU5d',
+    id: 'phone',
+    label: '电话',
+    href: 'tel:173****7856',
   },
   {
-    id: 'bilibili',
-    label: 'B站',
-    href: 'https://space.bilibili.com/275344092?spm_id_from=333.937.0.0',
-  },
-  {
-    id: 'xiaohongshu',
-    label: '小红书',
-    href: 'https://www.xiaohongshu.com/user/profile/5ceba8c8000000000502fd69',
+    id: 'email',
+    label: '邮箱',
+    href: 'mailto:192****6348@qq.com',
   },
 ]
 
@@ -44,49 +39,55 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
     title: 'Résumé',
     entries: [
       {
-        period: '2013 – 2017',
-        place: 'Sun Yat-sen University',
-        role: 'B.S. in Software Engineering',
-      },
-      {
-        period: '2017 – 2020',
-        place: 'HOTSAR Studio · Shanghai',
-        role: 'Co-founder',
-        logo: { src: `${import.meta.env.BASE_URL}images/hotsar.jpg`, alt: 'HOTSAR' },
-        points: [
-          'Co-founder · team of 20+',
-          'Clients: Alibaba brands, Tencent, NetEase, DiDi, China Resources, McDonald’s…',
-          'Work: development / creative direction / animation / team management',
-        ],
-      },
-      {
-        period: '2020 – 2025',
-        place: 'Bad Printer Studio · Shenzhen',
-        role: 'Founder',
-        logo: { src: `${import.meta.env.BASE_URL}images/bp.png`, alt: 'Bad Printer Studio' },
-        points: [
-          'Founder · team of 14',
-          'Clients: Honor of Kings / Trip.com / ByteDance / Kuaishou / VIVO / Tecno / Xiaomi / IM Motors…',
-          'Work: team management / creative direction / animation / development',
-        ],
-      },
-      {
-        period: '2025 – Now',
-        place: 'Content Creator',
+        period: '2021.09 – 2024.06',
+        place: 'Hubei University',
+        role: 'Cartography & GIS · M.S.',
         groups: [
           {
-            heading: '小郑还挺忙',
-            logoImg: `${import.meta.env.BASE_URL}images/buzyzheng.png`,
-            sub: 'tech-DIY creator',
-            items: ['120K on Douyin · 87K on Bilibili · 23K on Xiaohongshu'],
+            heading: 'Contact',
+            items: ['Phone: 173****7856', 'Email: 192****6348@qq.com'],
             links: SOCIAL_LINKS,
           },
         ],
       },
       {
-        period: '2026 – Now',
-        place: 'Indie Developer',
-        groups: [{ logo: 'zooop', sub: 'AI creation platform', link: 'https://zooop.ai/' }],
+        period: '2017.09 – 2021.06',
+        place: 'Anhui Agricultural University',
+        role: 'Geographic Information Science · B.S.',
+      },
+      {
+        period: '2022.12 – 2024.04',
+        place: 'Wuhan Zondy Cyber Co., Ltd.',
+        role: 'WebGIS Developer',
+        points: [
+          'Engine kernel R&D & maintenance for Cesium, Leaflet, Mapbox GL, OpenLayers — new features, detailed design, development, and system testing',
+          'Authored and maintained the developer-platform example site; proficient in producing, publishing, and updating geospatial data',
+          'Participated in the localization upgrade of the GIS platform, including feature development and base-object interface design & implementation',
+        ],
+      },
+      {
+        period: '2022.12 – 2023.12',
+        place: 'Locally-Made GIS Platform Upgrade',
+        role: 'WebGIS Developer',
+        points: [
+          'Built a scene-roaming tool on Cesium',
+          'Implemented shadow-ratio analysis on Cesium',
+          'Authored and maintained the developer-platform example site',
+          'Designed and implemented the Geometry base-class interface (pre-research)',
+          'Delivered an innovative, self-developed GIS platform supporting multiple project applications',
+          'Tech: Cesium & Leaflet secondary development',
+        ],
+      },
+      {
+        period: '2022.12 – 2024.03',
+        place: 'Locally-Made GIS Server Maintenance',
+        role: 'GIS Data & Ops Engineer',
+        points: [
+          'Produced, published, updated, archived, and maintained geospatial data',
+          'Maintained the server daily to guarantee stable data access and API calls',
+          'Kept the localized GIS server running to support features, site showcases, and project delivery',
+          'Tech: ArcGIS · MapGIS · IGServer',
+        ],
       },
     ],
   },
@@ -94,49 +95,55 @@ const RESUME: Record<'en' | 'zh', { title: string; entries: ResumeEntry[] }> = {
     title: 'Résumé',
     entries: [
       {
-        period: '2013 – 2017',
-        place: '中山大学',
-        role: '软件工程 · 本科',
-      },
-      {
-        period: '2017 – 2020',
-        place: 'HOTSAR 工作室 · 上海',
-        role: '联合创始人',
-        logo: { src: `${import.meta.env.BASE_URL}images/hotsar.jpg`, alt: 'HOTSAR' },
-        points: [
-          '联合创始人，团队人数 20+',
-          '服务客户：阿里系品牌、腾讯、网易、滴滴、华润、麦当劳…',
-          '负责：技术开发 / 创意策划 / 动画制作 / 团队管理',
-        ],
-      },
-      {
-        period: '2020 – 2025',
-        place: '坏打印机工作室 · 深圳',
-        role: '创始人',
-        logo: { src: `${import.meta.env.BASE_URL}images/bp.png`, alt: '坏打印机工作室' },
-        points: [
-          '创始人，团队人数 14',
-          '服务客户：王者荣耀 / 携程 / 字节 / 快手 / VIVO / 传音 / 小米…',
-          '负责：团队管理 / 创意策划 / 动画制作 / 技术开发',
-        ],
-      },
-      {
-        period: '2025 – 至今',
-        place: '自媒体博主',
+        period: '2021.09 – 2024.06',
+        place: '湖北大学',
+        role: '地图学与地理信息系统 · 研究生',
         groups: [
           {
-            heading: '小郑还挺忙',
-            logoImg: `${import.meta.env.BASE_URL}images/buzyzheng.png`,
-            sub: '科技 DIY 博主',
-            items: ['抖音 12 万 · B站 8.7 万 · 小红书 2.3 万 关注'],
+            heading: '联系方式',
+            items: ['电话：173****7856', '邮箱：192****6348@qq.com'],
             links: SOCIAL_LINKS,
           },
         ],
       },
       {
-        period: '2026 – 至今',
-        place: '独立开发',
-        groups: [{ logo: 'zooop', sub: 'AI 创作平台', link: 'https://zooop.ai/' }],
+        period: '2017.09 – 2021.06',
+        place: '安徽农业大学',
+        role: '地理信息科学 · 本科',
+      },
+      {
+        period: '2022.12 – 2024.04',
+        place: '武汉中地数码科技有限公司',
+        role: 'WebGIS 开发工程师',
+        points: [
+          '参与 cesium、leaflet、mapboxgl、openlayer 等地图引擎内核库新功能的详细设计、研发、维护、系统测试及相关配套工作',
+          '负责开发者平台示例站点的编写和维护，熟悉各种地理数据的制作发布和更新',
+          '参与国产化 GIS 平台的升级改造项目，包括各种需求功能的研发、基础对象接口的设计与实现',
+        ],
+      },
+      {
+        period: '2022.12 – 2023.12',
+        place: '国产化 GIS 平台的升级改造',
+        role: 'WebGIS 开发工程师',
+        points: [
+          '基于 cesium 的场景漫游工具的实现',
+          '基于 cesium 的阴影率分析功能的实现',
+          '负责开发者平台示例站点的编写和维护',
+          'Geometry 几何基类接口预研设计和实现',
+          '提供自主创新的国产化 GIS 平台，支持各种项目应用',
+          '项目技术：cesium 二次开发、leaflet 二次开发',
+        ],
+      },
+      {
+        period: '2022.12 – 2024.03',
+        place: '国产化 GIS 服务器的维护',
+        role: 'GIS 数据与运维工程师',
+        points: [
+          '各种空间地理数据的制作、发布、更新、归档和维护',
+          '服务器的日常维护，保证数据的稳定访问及调用',
+          '运维国产化 GIS 服务器平台，以支撑功能实现、站点展示和项目交付',
+          '项目技术：Arcgis、Mapgis、IGServer',
+        ],
       },
     ],
   },
